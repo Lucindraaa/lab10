@@ -1,2 +1,4 @@
 # Git Lab 10
 Hello, Git!
+
+Conclusion: Git version control works.
